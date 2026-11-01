@@ -1,54 +1,54 @@
 {
-  "target_month": "2026年08月",
-  "release_day": "2026年10月01日",
-  "year_month": "202608",
-  "generated_at": "2026-10-01T00:42:42.209668+00:00",
-  "rows_total": 4393340,
-  "features_total": 4386980,
+  "target_month": "2026年09月",
+  "release_day": "2026年11月01日",
+  "year_month": "202609",
+  "generated_at": "2026-11-01T00:16:28.396177+00:00",
+  "rows_total": 4393030,
+  "features_total": 4386664,
   "by_layer": {
     "stop": {
       "label": "一時停止",
-      "n": 1521096
+      "n": 1520587
     },
     "stopline": {
       "label": "停止線",
-      "n": 125536
+      "n": 125482
     },
     "signal": {
       "label": "信号機",
-      "n": 198980
+      "n": 198952
     },
     "crosswalk": {
       "label": "横断歩道",
-      "n": 1093753
+      "n": 1093531
     },
     "oneway": {
       "label": "一方通行",
-      "n": 112817
+      "n": 112836
     },
     "turn_restrict": {
       "label": "転回・右左折規制",
-      "n": 407022
+      "n": 406816
     },
     "speed": {
       "label": "最高速度・徐行",
-      "n": 196308
+      "n": 197134
     },
     "no_entry": {
       "label": "通行止め・通行禁止",
-      "n": 97568
+      "n": 97405
     },
     "parking": {
       "label": "駐車・停車",
-      "n": 301426
+      "n": 301323
     },
     "lane": {
       "label": "通行帯・中央線",
-      "n": 268934
+      "n": 269048
     },
     "bicycle": {
       "label": "自転車",
-      "n": 63277
+      "n": 63288
     },
     "priority": {
       "label": "優先道路",
@@ -56,7 +56,7 @@
     },
     "other": {
       "label": "その他",
-      "n": 181
+      "n": 180
     }
   },
   "prefectures": [
@@ -109,12 +109,12 @@
     "9"
   ],
   "n_prefectures": 47,
-  "anomalies_total": 356634,
+  "anomalies_total": 356636,
   "pmtiles_mb": 309.7,
-  "pmtiles_bytes": 309749917,
-  "pmtiles_sha256": "02171ea9066bdd4cf36a4e7abdc1622eef218817650a427b5fb98ea0257f99a4",
+  "pmtiles_bytes": 309679412,
+  "pmtiles_sha256": "9aed8f6d1d9e1d4ddce84022d559817df21fdb75b1a654a451ea33ef84469303",
   "pmtiles_in_repo": false,
-  "pmtiles_url": "https://shi-works.com/pmtiles/jartic-traffic-regulation-converter/202608/regulation.pmtiles",
+  "pmtiles_url": "https://shi-works.com/pmtiles/jartic-traffic-regulation-converter/202609/regulation.pmtiles",
   "tiles": {
     "min_zoom": 9,
     "max_zoom": 14,
